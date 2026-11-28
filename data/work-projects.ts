@@ -1,5 +1,37 @@
 export const workProjects = [
   {
+    title: "SCENTS & MISTS",
+    subtext: "Freelance Client Project • E-Commerce & 3D Showcase",
+    description:
+      "A luxury fragrance e-commerce platform, interactive 3D perfume showcase, live concierge chat, pinpoint GPS delivery mapping, and executive admin dashboard with automated flash sale campaigns.",
+    tech: [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Three.js",
+      "React Three Fiber",
+      "React Three Drei",
+      "Framer Motion",
+      "Supabase PostgreSQL",
+      "Supabase Auth",
+      "Supabase Storage",
+      "TanStack Query",
+      "TanStack Table",
+      "Leaflet & OpenStreetMap",
+      "Radix UI",
+      "React Hook Form",
+      "Zod",
+      "Recharts",
+    ],
+    link: "https://scentandmists.vercel.app/",
+    images: [
+      "/asset/projects/ScentsAndMists/scents-web-3d.jpg",
+      "/asset/projects/ScentsAndMists/scents-mobile-3d.jpg",
+      "/asset/projects/ScentsAndMists/scents-web-hero.jpg",
+    ],
+  },
+  {
     title: "EVERYTHING HALAL",
     subtext: "Built with React Native",
     description:
