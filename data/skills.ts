@@ -1,7 +1,7 @@
 export const skills = [
   {
     category: "Mobile Development",
-    items: ["React Native", "Swift", "Expo", "Redux Toolkit", "Lottie Animation", "Google Maps API", "Firebase FCM"]
+    items: ["React Native", "C++20 / JSI", "Swift", "Expo", "Expo GL", "Custom GLSL Shaders", "Reanimated 3", "op-sqlite (SQLCipher)", "sqlite-vec", "llama.rn (GGUF)", "Redux Toolkit", "Lottie Animation", "Google Maps API", "Firebase FCM"]
   },
   {
     category: "Web & AI Stack",
