@@ -280,7 +280,7 @@ export default function WorkProjects() {
 
               return (
                 <motion.div
-                  key={idx}
+                  key={project.title}
                   id={`work-project-${idx}`}
                   initial={{ opacity: 0, y: 50 }}
                   whileInView={{ opacity: 1, y: 0 }}

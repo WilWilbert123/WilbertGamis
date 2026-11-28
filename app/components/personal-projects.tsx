@@ -36,7 +36,7 @@ export default function PersonalProjects() {
           <div className="flex flex-col border-t-[2px] border-foreground/20">
             {personalProjects.slice(0, 3).map((project, idx) => (
               <motion.button
-                key={idx}
+                key={project.title}
                 initial={{ opacity: 0, x: idx % 2 === 0 ? -50 : 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.3 }}
@@ -134,7 +134,7 @@ export default function PersonalProjects() {
                     href={selectedProject.link !== "#" ? selectedProject.link : undefined}
                     target={selectedProject.link !== "#" ? "_blank" : undefined}
                     rel="noopener noreferrer"
-                    className="block relative w-full aspect-video mb-8 group cursor-pointer shrink-0"
+                    className="block relative w-full aspect-video mb-6 group cursor-pointer shrink-0"
                   >
                     <div className="absolute inset-0 bg-foreground/10 group-hover:bg-transparent transition-colors z-10 pointer-events-none" />
 
@@ -155,6 +155,32 @@ export default function PersonalProjects() {
                     />
                   </a>
                 ) : null}
+
+                {/* Action Links (Web & Google Play Store) */}
+                {(selectedProject.link !== "#" || (selectedProject as any).playStoreLink) && (
+                  <div className="flex flex-wrap gap-4 mb-8">
+                    {selectedProject.link && selectedProject.link !== "#" && (
+                      <a
+                        href={selectedProject.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-['Silkscreen'] text-xs sm:text-sm bg-foreground text-background px-5 py-3 pixel-border hover:opacity-90 transition-opacity inline-flex items-center gap-3 uppercase"
+                      >
+                        VISIT LIVE WEB <ArrowRight size={16} className="transform -rotate-45" />
+                      </a>
+                    )}
+                    {(selectedProject as any).playStoreLink && (
+                      <a
+                        href={(selectedProject as any).playStoreLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-['Silkscreen'] text-xs sm:text-sm bg-background text-foreground px-5 py-3 pixel-border hover:bg-foreground hover:text-background transition-colors inline-flex items-center gap-3 uppercase"
+                      >
+                        GOOGLE PLAY STORE <ArrowRight size={16} className="transform -rotate-45" />
+                      </a>
+                    )}
+                  </div>
+                )}
 
                 {/* Tech Stack */}
                 {selectedProject.tech && selectedProject.tech.length > 0 && (
